@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TR-001",
+    "name": "LAGFERRY route information",
+    "mode": "Ferry",
+    "route_summary": "Add individual routes after checking the official LAGFERRY route and schedule page.",
+    "stops": [],
+    "fare": "",
+    "schedule": "",
+    "official_url": "https://lagferry.gov.ng/routes-schedules/",
+    "verification_status": "needs_manual_entry",
+    "last_verified": ""
+  },
+  {
+    "id": "TR-002",
+    "name": "LAMATA transport information",
+    "mode": "BRT / Rail",
+    "route_summary": "Add routes and stations after checking official LAMATA information.",
+    "stops": [],
+    "fare": "",
+    "schedule": "",
+    "official_url": "https://www.lamata-ng.com/",
+    "verification_status": "needs_manual_entry",
+    "last_verified": ""
+  }
+]

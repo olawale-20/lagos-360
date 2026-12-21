@@ -1,0 +1,17 @@
+[
+  {
+    "id": "EVT-001",
+    "name": "Example event template — replace before publishing",
+    "category": "Culture",
+    "venue": "",
+    "area": "",
+    "start_date": "",
+    "end_date": "",
+    "description": "Template only. Add events after confirming with the organiser or venue.",
+    "ticket_url": "",
+    "organiser": "",
+    "source_url": "",
+    "verification_status": "template_do_not_publish",
+    "last_verified": ""
+  }
+]

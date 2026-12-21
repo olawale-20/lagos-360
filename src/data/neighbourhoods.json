@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Lagos Island",
+    "lga": "Lagos Island",
+    "description": "Historic commercial and cultural core of Lagos.",
+    "latitude": 6.4541,
+    "longitude": 3.3947
+  },
+  {
+    "name": "Ikeja",
+    "lga": "Ikeja",
+    "description": "State capital area and major administrative, commercial and transport hub.",
+    "latitude": 6.6018,
+    "longitude": 3.3515
+  },
+  {
+    "name": "Lekki",
+    "lga": "Eti-Osa",
+    "description": "Urban corridor with residential, commercial, leisure and conservation destinations.",
+    "latitude": 6.4474,
+    "longitude": 3.5418
+  },
+  {
+    "name": "Yaba",
+    "lga": "Lagos Mainland",
+    "description": "Major education, technology and commercial district.",
+    "latitude": 6.5095,
+    "longitude": 3.3711
+  },
+  {
+    "name": "Ikorodu",
+    "lga": "Ikorodu",
+    "description": "Major Lagos division with road and ferry connections.",
+    "latitude": 6.6194,
+    "longitude": 3.5105
+  },
+  {
+    "name": "Badagry",
+    "lga": "Badagry",
+    "description": "Coastal town with important historical and cultural heritage sites.",
+    "latitude": 6.415,
+    "longitude": 2.8813
+  }
+]

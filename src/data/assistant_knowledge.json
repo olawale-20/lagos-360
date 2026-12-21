@@ -1,0 +1,59 @@
+[
+  {
+    "keywords": [
+      "eyo",
+      "masquerade",
+      "festival",
+      "adamu orisha"
+    ],
+    "answer": "Eyo, also known as Adamu Orisha Play, is a ceremonial tradition associated with Lagos Island. It is not safe to assume it happens every year. Check an official announcement for dates, access and visitor guidance.",
+    "source_url": "https://www.lagosstate.gov.ng/"
+  },
+  {
+    "keywords": [
+      "emergency",
+      "help",
+      "urgent",
+      "lasema"
+    ],
+    "answer": "For emergencies in Lagos, the Lagos State Government publishes LASEMA toll-free lines 767 and 112. If someone is in immediate danger, contact emergency services directly.",
+    "source_url": "https://www.lagosstate.gov.ng/connect"
+  },
+  {
+    "keywords": [
+      "ferry",
+      "boat",
+      "lagferry"
+    ],
+    "answer": "For current ferry routes and schedules, check the official LAGFERRY routes and schedules page. Schedules and fares can change, so confirm before travelling.",
+    "source_url": "https://lagferry.gov.ng/routes-schedules/"
+  },
+  {
+    "keywords": [
+      "brt",
+      "bus",
+      "rail",
+      "train",
+      "lamata"
+    ],
+    "answer": "For BRT and rail route information, start with LAMATA's official website. Route and service details should be checked against the latest operator information.",
+    "source_url": "https://www.lamata-ng.com/"
+  },
+  {
+    "keywords": [
+      "pharmacy",
+      "chemist"
+    ],
+    "answer": "Before relying on a pharmacy listing, verify the premises through the Pharmacy Council of Nigeria. Sample pharmacy records are not endorsements.",
+    "source_url": "https://pcn.gov.ng/"
+  },
+  {
+    "keywords": [
+      "hospital",
+      "clinic",
+      "healthcare"
+    ],
+    "answer": "For healthcare facility listings in Lagos, use HEFAMAA's official information and confirm the facility's current registration status.",
+    "source_url": "https://hefamaa.lagosstate.gov.ng/"
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "Q001",
+    "question": "What is the traditional name also associated with the Eyo Festival?",
+    "options": [
+      "Adamu Orisha Play",
+      "Osun-Osogbo",
+      "New Yam Festival",
+      "Argungu Festival"
+    ],
+    "answer": 0,
+    "explanation": "The Eyo tradition is also known as Adamu Orisha Play and is associated with Lagos Island.",
+    "source_url": "https://www.lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q002",
+    "question": "Which part of Lagos is most closely associated with the historic Eyo procession?",
+    "options": [
+      "Badagry",
+      "Lagos Island",
+      "Ikorodu",
+      "Epe"
+    ],
+    "answer": 1,
+    "explanation": "The Eyo tradition is strongly associated with Lagos Island.",
+    "source_url": "https://www.lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q003",
+    "question": "What does LAMATA stand for?",
+    "options": [
+      "Local Area Motor Transport Association",
+      "Lagos Metro and Taxi Authority",
+      "Lagos Metropolitan Area Transport Authority",
+      "Lagos Marine and Tourism Agency"
+    ],
+    "answer": 2,
+    "explanation": "LAMATA is the Lagos Metropolitan Area Transport Authority.",
+    "source_url": "https://www.lamata-ng.com/"
+  },
+  {
+    "id": "Q004",
+    "question": "Which agency is responsible for planning and coordinating public transport in Lagos?",
+    "options": [
+      "PCN",
+      "HEFAMAA",
+      "LASIEC",
+      "LAMATA"
+    ],
+    "answer": 3,
+    "explanation": "LAMATA plans and coordinates the Lagos metropolitan transport system.",
+    "source_url": "https://www.lamata-ng.com/"
+  },
+  {
+    "id": "Q005",
+    "question": "What is the name of the conservation centre known for its canopy walkway in Lekki?",
+    "options": [
+      "Lekki Conservation Centre",
+      "Freedom Park",
+      "Jhalobia Recreation Park",
+      "Omu Resort"
+    ],
+    "answer": 0,
+    "explanation": "Lekki Conservation Centre is a nature conservation destination in Lekki.",
+    "source_url": "https://ncfnigeria.org/"
+  },
+  {
+    "id": "Q006",
+    "question": "The National Theatre in Iganmu was renamed what?",
+    "options": [
+      "J.K. Randle Theatre",
+      "Wole Soyinka Centre for Culture and Creative Arts",
+      "Lagos Heritage House",
+      "Nigerian Arts Pavilion"
+    ],
+    "answer": 1,
+    "explanation": "The former National Theatre is now known as the Wole Soyinka Centre for Culture and Creative Arts.",
+    "source_url": "https://www.ncac.gov.ng/"
+  },
+  {
+    "id": "Q007",
+    "question": "Which Lagos neighbourhood is home to the University of Lagos?",
+    "options": [
+      "Badagry",
+      "Ajah",
+      "Yaba/Akoka",
+      "Lekki Phase 1"
+    ],
+    "answer": 2,
+    "explanation": "The University of Lagos is located at Akoka, in the Yaba area.",
+    "source_url": "https://www.unilag.edu.ng/"
+  },
+  {
+    "id": "Q008",
+    "question": "What is the capital of Lagos State?",
+    "options": [
+      "Lagos Island",
+      "Epe",
+      "Ikorodu",
+      "Ikeja"
+    ],
+    "answer": 3,
+    "explanation": "Ikeja is the capital of Lagos State.",
+    "source_url": "https://lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q009",
+    "question": "Which water transport operator serves Lagos waterways?",
+    "options": [
+      "LAGFERRY",
+      "LAMATA Rail",
+      "LASTMA Ferry Unit",
+      "NIMASA City Bus"
+    ],
+    "answer": 0,
+    "explanation": "LAGFERRY is the Lagos State waterways passenger ferry service. Check its official site for current routes.",
+    "source_url": "https://lagferry.gov.ng/"
+  },
+  {
+    "id": "Q010",
+    "question": "What is the full name of the Lagos emergency management agency?",
+    "options": [
+      "Lagos State Environment Agency",
+      "Lagos State Emergency Management Agency",
+      "Lagos Safety and Medical Agency",
+      "Lagos Emergency Services Authority"
+    ],
+    "answer": 1,
+    "explanation": "LASEMA stands for Lagos State Emergency Management Agency.",
+    "source_url": "https://lasema.com.ng/"
+  },
+  {
+    "id": "Q011",
+    "question": "Which district is home to Tafawa Balewa Square?",
+    "options": [
+      "Oshodi",
+      "Badagry",
+      "Onikan",
+      "Ikeja GRA"
+    ],
+    "answer": 2,
+    "explanation": "Tafawa Balewa Square is in the Onikan area of Lagos Island.",
+    "source_url": "https://lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q012",
+    "question": "Which Lagos area is widely known as a major technology and education hub?",
+    "options": [
+      "Epe",
+      "Ibeju-Lekki",
+      "Badagry",
+      "Yaba"
+    ],
+    "answer": 3,
+    "explanation": "Yaba is associated with higher education institutions and a technology ecosystem.",
+    "source_url": "https://www.unilag.edu.ng/"
+  },
+  {
+    "id": "Q013",
+    "question": "Which council regulates pharmacy premises in Nigeria?",
+    "options": [
+      "Pharmacy Council of Nigeria",
+      "LAMATA",
+      "HEFAMAA",
+      "Nigerian Tourism Development Authority"
+    ],
+    "answer": 0,
+    "explanation": "The Pharmacy Council of Nigeria regulates pharmacy practice and premises.",
+    "source_url": "https://pcn.gov.ng/"
+  },
+  {
+    "id": "Q014",
+    "question": "Which Lagos agency oversees the monitoring and accreditation of private health facilities in Lagos State?",
+    "options": [
+      "LASIEC",
+      "HEFAMAA",
+      "LASEMA",
+      "LAMATA"
+    ],
+    "answer": 1,
+    "explanation": "HEFAMAA is the Lagos State Health Facility Monitoring and Accreditation Agency.",
+    "source_url": "https://hefamaa.lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q015",
+    "question": "Which bridge links Lagos Island with the mainland and is a major Lagos landmark?",
+    "options": [
+      "Eko Atlantic Bridge",
+      "Carter Bridge",
+      "Third Mainland Bridge",
+      "Lekki-Ikoyi Link Bridge"
+    ],
+    "answer": 2,
+    "explanation": "Third Mainland Bridge is a major road link between Lagos Island and the mainland.",
+    "source_url": "https://lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q016",
+    "question": "Which historic Lagos town is associated with the Badagry heritage route?",
+    "options": [
+      "Ikeja",
+      "Maryland",
+      "Ojota",
+      "Badagry"
+    ],
+    "answer": 3,
+    "explanation": "Badagry is known for important coastal and Nigerian history sites.",
+    "source_url": "https://ncmm.gov.ng/museums/"
+  },
+  {
+    "id": "Q017",
+    "question": "Which Lagos Island public space was formerly a colonial-era prison?",
+    "options": [
+      "Freedom Park",
+      "Muri Okunola Park",
+      "Ndubuisi Kanu Park",
+      "Johnson Jakande Tinubu Park"
+    ],
+    "answer": 0,
+    "explanation": "Freedom Park was developed on the site of the former colonial prison on Lagos Island.",
+    "source_url": "https://freedomparklagos.com/"
+  },
+  {
+    "id": "Q018",
+    "question": "What is the name of the Lagos State urban rail system planning authority?",
+    "options": [
+      "NCAA",
+      "LAMATA",
+      "LAGFERRY",
+      "PCN"
+    ],
+    "answer": 1,
+    "explanation": "LAMATA is the transport authority responsible for the Lagos metropolitan area system.",
+    "source_url": "https://www.lamata-ng.com/"
+  },
+  {
+    "id": "Q019",
+    "question": "Which of these is a Lagos coastal neighbourhood?",
+    "options": [
+      "Kano",
+      "Abeokuta",
+      "Lekki",
+      "Jos"
+    ],
+    "answer": 2,
+    "explanation": "Lekki is a coastal urban corridor in Lagos State.",
+    "source_url": "https://lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q020",
+    "question": "Which art gallery in Lekki is associated with Nigerian artist and textile traditions?",
+    "options": [
+      "National Museum Jos",
+      "Ben Enwonwu House Abuja",
+      "Osogbo Art Centre",
+      "Nike Art Gallery"
+    ],
+    "answer": 3,
+    "explanation": "Nike Art Gallery in Lekki is known for Nigerian visual arts and textile traditions.",
+    "source_url": "https://www.nikeartgallery.com/"
+  },
+  {
+    "id": "Q021",
+    "question": "What does LASEMA primarily coordinate?",
+    "options": [
+      "Emergency management and response",
+      "Public rail timetables",
+      "Pharmacy registration",
+      "School admissions"
+    ],
+    "answer": 0,
+    "explanation": "LASEMA coordinates emergency management and response in Lagos State.",
+    "source_url": "https://lasema.com.ng/"
+  },
+  {
+    "id": "Q022",
+    "question": "Which Lagos neighbourhood is the state capital's main administrative centre?",
+    "options": [
+      "Epe",
+      "Ikeja",
+      "Lekki",
+      "Badagry"
+    ],
+    "answer": 1,
+    "explanation": "Ikeja is the state capital and an administrative centre.",
+    "source_url": "https://lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q023",
+    "question": "What should you check before visiting a listed Lagos event?",
+    "options": [
+      "The number of emojis in the advert",
+      "Nothing; all listings are permanent",
+      "Date, venue and organiser confirmation",
+      "Only the event poster colour"
+    ],
+    "answer": 2,
+    "explanation": "Event details can change. Confirm date, venue and organiser through an official source before travelling.",
+    "source_url": "https://lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q024",
+    "question": "What should a Lagos 360 pharmacy listing have before it is published?",
+    "options": [
+      "A catchy slogan only",
+      "A random map pin",
+      "A social media nickname only",
+      "A verified premises record and reliable source"
+    ],
+    "answer": 3,
+    "explanation": "Pharmacy premises should be checked through the Pharmacy Council of Nigeria before being presented as verified.",
+    "source_url": "https://pcn.gov.ng/"
+  },
+  {
+    "id": "Q025",
+    "question": "Which historic Lagos district is known for Marina and the old commercial centre?",
+    "options": [
+      "Lagos Island",
+      "Epe",
+      "Ikorodu",
+      "Ojo"
+    ],
+    "answer": 0,
+    "explanation": "Marina is part of the historic commercial core of Lagos Island.",
+    "source_url": "https://lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q026",
+    "question": "Which organisation manages the Lekki Conservation Centre?",
+    "options": [
+      "PCN",
+      "Nigerian Conservation Foundation",
+      "LAMATA",
+      "LASEMA"
+    ],
+    "answer": 1,
+    "explanation": "Lekki Conservation Centre is a Nigerian Conservation Foundation project.",
+    "source_url": "https://ncfnigeria.org/"
+  },
+  {
+    "id": "Q027",
+    "question": "Which transport option operates on Lagos waterways?",
+    "options": [
+      "Intercity tram",
+      "Mountain railway",
+      "Passenger ferry",
+      "Cable car"
+    ],
+    "answer": 2,
+    "explanation": "Passenger ferries are part of Lagos waterways transport. Check LAGFERRY for current routes and schedules.",
+    "source_url": "https://lagferry.gov.ng/"
+  },
+  {
+    "id": "Q028",
+    "question": "Which Lagos location is home to the J. Randle Centre for Yoruba Culture and History?",
+    "options": [
+      "Oshodi",
+      "Iyana-Ipaja",
+      "Festac",
+      "Onikan"
+    ],
+    "answer": 3,
+    "explanation": "The J. Randle Centre is located in the Onikan area.",
+    "source_url": "https://www.jrandlescentre.com/"
+  },
+  {
+    "id": "Q029",
+    "question": "What is the safest way to treat an unverified place listing?",
+    "options": [
+      "Confirm details with an official source before relying on it",
+      "Assume the address is correct",
+      "Assume it is open 24 hours",
+      "Share it as verified immediately"
+    ],
+    "answer": 0,
+    "explanation": "Unverified listings should not be treated as confirmed. Check current details with the organisation.",
+    "source_url": "https://lagosstate.gov.ng/"
+  },
+  {
+    "id": "Q030",
+    "question": "Which Lagos location is associated with Elegushi Beach?",
+    "options": [
+      "Oshodi",
+      "Lekki",
+      "Ikeja",
+      "Yaba"
+    ],
+    "answer": 1,
+    "explanation": "Elegushi Beach is in the Lekki area of Lagos.",
+    "source_url": "https://lagosstate.gov.ng/"
+  }
+]
